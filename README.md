@@ -2,6 +2,8 @@
 
 Go Ethereum Analyze
 
+[![Public RPC Provided by BlockReq](https://blockreq.com/brand/public-rpc-badge.svg)](https://blockreq.com/?utm_source=github&utm_medium=sponsor&utm_campaign=geth-analyze)
+
 本仓库主要面向需要阅读以太坊源码的读者，暂时只关注研究智能合约安全必需的合约执行机制。网络和共识部分也欢迎朋友补充。
 
 本仓库复制官方的 `go-ethereum`，只进行解读，不做实际源码修改，供大家学习交流，请勿用于生产环境。欢迎交流学习！
